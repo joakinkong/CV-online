@@ -8,10 +8,10 @@ Está hecho como **sitio estático** con HTML, CSS y JavaScript plano, sin frame
 
 ## Qué vas a encontrar en el sitio
 
-- **Inicio**: presentación breve y datos personales.
+- **Inicio**: presentación breve, datos personales y link al CV en PDF.
 - **Sobre mí**: quién soy y qué busco.
 - **Habilidades**: lenguajes, tecnologías y herramientas que uso, con sus logos.
-- **Trayectoria**: educación, logros e idiomas.
+- **Trayectoria**: educación, cursos y competencias (con links a cada certificado) e intereses.
 - **Proyectos**: una selección de proyectos con descripción, tecnologías usadas y links a repositorio y demo.
 - **Contacto**: email, teléfono y GitHub.
 
@@ -30,7 +30,7 @@ La navbar tiene scroll-spy (resalta la sección que estás viendo), y hay botone
 ├── index.html        # Toda la página: hero, sobre mí, habilidades, trayectoria, proyectos, contacto
 ├── styles.css        # Estilos
 ├── script.js         # Toggle de tema + idioma + scroll-spy de la navbar + año del footer
-├── assets/           # Imágenes (foto de perfil y capturas de proyectos)
+├── assets/           # Imágenes (foto de perfil, capturas de proyectos y fotos de intereses)
 └── README.md
 ```
 

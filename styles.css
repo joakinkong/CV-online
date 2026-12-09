@@ -267,8 +267,8 @@ main {
 }
 
 .hero__photo img {
-  width: 128px;
-  height: 128px;
+  width: 168px;
+  height: 168px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid var(--border);
@@ -277,8 +277,8 @@ main {
 
 /* Estilo del placeholder cuando todavía no hay foto cargada */
 .hero__photo--placeholder {
-  width: 128px;
-  height: 128px;
+  width: 168px;
+  height: 168px;
   border-radius: 50%;
   border: 3px dashed var(--border);
   background:
@@ -444,6 +444,81 @@ main {
   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 
+/* Chip con foto (Intereses): miniatura redonda + foto grande al pasar el mouse.
+   En celular se abre al tocar (el chip es enfocable con tabindex). */
+.chip--photo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  padding-left: 0.3rem;
+  cursor: default;
+}
+
+.chip__photo {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: var(--pos, center);
+  box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--border);
+}
+
+.chip__preview {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  z-index: 20;
+  padding: 5px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), 0 12px 32px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px) scale(0.6);
+  transform-origin: bottom left;
+  transition: opacity var(--transition), transform 200ms ease, visibility 0s linear 200ms;
+  pointer-events: none;
+}
+
+/* La última foto se abre hacia la izquierda para no salirse de la pantalla */
+.chip--photo-end .chip__preview {
+  left: auto;
+  right: 0;
+  transform-origin: bottom right;
+}
+
+.chip__preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(340px, calc(100vw - 48px));
+  max-height: 340px;
+  border-radius: calc(var(--radius) - 5px);
+}
+
+.chip--photo:hover .chip__preview,
+.chip--photo:focus .chip__preview,
+.chip--photo:focus-within .chip__preview {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  transition: opacity var(--transition), transform 200ms ease, visibility 0s;
+}
+
+.chip--photo:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip__preview { transition: none; }
+}
+
 /* ---------- TARJETAS DE INFO (educación, logros) ---------- */
 .card-list {
   display: flex;
@@ -468,6 +543,26 @@ main {
 .info-card__meta {
   color: var(--text-muted);
   font-size: 0.9rem;
+}
+
+/* Tarjeta con documento: texto a la izquierda, botón "Ver certificado" a la derecha.
+   En pantallas angostas el botón baja debajo del texto. */
+.info-card--doc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+}
+
+.info-card__text {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.info-card--doc .btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 /* ---------- GRILLA DE PROYECTOS ---------- */

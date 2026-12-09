@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Joaquín Barreira — CV</title>
-  <meta name="description" content="CV de Joaquín Barreira, estudiante del último año de la especialización en computación." />
+  <meta name="description" content="CV de Joaquín Barreira, Técnico en Computación (E.T. N°35, 2026), haciendo el ingreso a Ingeniería en Sistemas." />
   <link rel="stylesheet" href="styles.css" />
 
   <!--
@@ -80,7 +80,7 @@
       <div class="hero__text">
         <p class="hero__greeting" data-en="Hi! I'm">¡Hola! Soy</p>
         <h1>Joaquín Barreira</h1>
-        <p class="hero__subtitle" data-en="Final-year student specializing in computer science">Estudiante del último año de la especialización en computación</p>
+        <p class="hero__subtitle" data-en="Computer Technician · Taking the entrance course for Systems Engineering">Técnico en Computación · Haciendo el ingreso a Ingeniería en Sistemas</p>
 
         <!--
           DATOS PERSONALES:
@@ -101,6 +101,7 @@
         <div class="hero__cta">
           <a href="#proyectos" class="btn btn--primary" data-en="View projects">Ver proyectos</a>
           <a href="#contacto" class="btn btn--ghost" data-en="Contact">Contacto</a>
+          <a href="https://drive.google.com/file/d/1UKxvNpj6rsmEtGtwFQWjYc14rq-wDV_N/view" class="btn btn--ghost" target="_blank" rel="noopener">CV ↗</a>
         </div>
       </div>
     </section>
@@ -109,9 +110,9 @@
     <section id="sobre-mi" class="section">
       <h2 class="section__title" data-en="About me">Sobre mí</h2>
       <p class="section__text"
-         data-en="Final-year student specializing in computer science, looking for my first professional experience. I'm an enthusiastic person with a strong ability to learn new things: every project is a chance to pick up new tools and improve. I'm driven by the idea that, starting from a single idea, you can build anything.">
-        Estudiante del último año de la especialización en computación, en busca de mi primera
-        experiencia profesional. Me defino como una persona entusiasta y con mucha facilidad para
+         data-en="Computer Technician, graduated from E.T. N°35 in 2026, currently taking the entrance course for Systems Engineering. I'm looking for my first professional experience. I'm an enthusiastic person with a strong ability to learn new things: every project is a chance to pick up new tools and improve. I'm driven by the idea that, starting from a single idea, you can build anything.">
+        Técnico en Computación egresado de la E.T. N°35 en 2026, haciendo el ingreso a Ingeniería
+        en Sistemas. Estoy en busca de mi primera experiencia profesional. Me defino como una persona entusiasta y con mucha facilidad para
         aprender cosas nuevas: cada proyecto es una oportunidad para incorporar herramientas y
         mejorar. Me motiva la idea de que, partiendo de una sola idea, se puede crear cualquier cosa.
       </p>
@@ -154,15 +155,24 @@
       </ul>
     </section>
 
-    <!-- ===================== TRAYECTORIA (educación, logros, idiomas, intereses) ===================== -->
+    <!-- ===================== TRAYECTORIA (educación, cursos y competencias, intereses) ===================== -->
     <section id="trayectoria" class="section">
       <h2 class="section__title" data-en="Background">Trayectoria</h2>
 
+      <!--
+        CERTIFICADOS: los botones "Ver certificado" abren el archivo en Google Drive
+        (carpeta pública). Para actualizar uno sin tocar la página, en Drive usá
+        clic derecho > Administrar versiones > Subir nueva versión: así el link no cambia.
+        Si subís un archivo nuevo, cambia el ID y hay que actualizar el href acá.
+      -->
       <h3 class="section__subtitle" data-en="Education">Educación</h3>
       <div class="card-list">
-        <article class="info-card">
-          <h4 class="info-card__title">Escuela Técnica N°35 "Ingeniero E. Latzina"</h4>
-          <p class="info-card__meta" data-en="Specialization in Computer Science · Graduation: 2026">Especialización en Computación · Egreso: 2026</p>
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title">Escuela Técnica N°35 "Ingeniero E. Latzina"</h4>
+            <p class="info-card__meta" data-en="Computer Technician · Graduated in 2026">Técnico en Computación · Egresado en 2026</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1FQwijm04fYP1GX_bSPbELIWgwRDlKxi5/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View diploma ↗">Ver diploma ↗</a>
         </article>
 
         <article class="info-card">
@@ -171,25 +181,76 @@
         </article>
       </div>
 
-      <h3 class="section__subtitle" data-en="Achievements">Logros</h3>
+      <h3 class="section__subtitle" data-en="Courses &amp; competitions">Cursos y competencias</h3>
       <div class="card-list">
-        <article class="info-card">
-          <h4 class="info-card__title" data-en="Provincial finalist — 2025 Robotics Cup">Finalista provincial — Copa Robótica 2025</h4>
-          <p class="info-card__meta" data-en="Oozma Kappa team">Equipo Oozma Kappa</p>
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title">Generación T — Streambe</h4>
+            <p class="info-card__meta" data-en="Software development training program, Stage 2 · 80 hours over 6 months · 2026">Trayecto formativo en desarrollo de software, Stage 2 · 80 horas en 6 meses · 2026</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1qrbfQy8qDbMC4QjnYggSC-0Yp07rgDtq/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
+        </article>
+
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title" data-en="Provincial semifinalist — Educabot Robotics Cup 2026">Semifinalista provincial — Copa Robótica Educabot 2026</h4>
+            <p class="info-card__meta" data-en="Robotics competition organized by Educabot · Oozma Kappa team">Competencia de robótica organizada por Educabot · Equipo Oozma Kappa</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1LY3baE3VQhkRa31QNnjbRdhgzst7MTjq/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
+        </article>
+
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title" data-en="AeroHack Joven workshop — Fundación Ciencia Joven">Taller AeroHack Joven — Fundación Ciencia Joven</h4>
+            <p class="info-card__meta" data-en="Data and AI applied to local problems · Expo STEAM Virtual · 2026">Datos e IA aplicados a problemas locales · Expo STEAM Virtual · 2026</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1lvGIfz3xQuJ7NH1MKnMrsBsi6LKVaIao/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
+        </article>
+
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title" data-en="Potential assessment — Alkemy">Evaluación de potencial — Alkemy</h4>
+            <p class="info-card__meta" data-en="Score: 80% · October 2026">Calificación: 80% · Octubre 2026</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1IeU0lOl55AiKYzJWLLiBwBsgQJI76pHz/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
+        </article>
+
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title" data-en="Provincial semifinalist — Argentina Robotics Cup 2025">Semifinalista provincial — Copa Robótica Argentina 2025</h4>
+            <p class="info-card__meta" data-en="Robotics competition organized by Educabot · Oozma Kappa team">Competencia de robótica organizada por Educabot · Equipo Oozma Kappa</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1ntAvgH5DRulZkITHyyLnWsavVS-sxZsQ/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
+        </article>
+
+        <article class="info-card info-card--doc">
+          <div class="info-card__text">
+            <h4 class="info-card__title" data-en="English Immersion Program — The Borough">Campamento de inmersión en inglés — The Borough</h4>
+            <p class="info-card__meta" data-en="3-day intensive program · 2025">Programa intensivo de 3 días · 2025</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1MssIf62sM25k8Mfr8CraJOEQ3WmKvqCu/view" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="View certificate ↗">Ver certificado ↗</a>
         </article>
       </div>
 
-      <h3 class="section__subtitle" data-en="Languages">Idiomas</h3>
-      <ul class="chips">
-        <li class="chip" data-en="Spanish — Native">Español — Nativo</li>
-        <li class="chip" data-en="English — Upper-intermediate">Inglés — Intermedio/alto</li>
-      </ul>
-
       <h3 class="section__subtitle" data-en="Interests">Intereses</h3>
+      <!-- Chips con foto: miniatura redonda; al pasar el mouse (o tocar en el celular)
+           se abre la foto grande arriba. --pos encuadra la cara en la miniatura. -->
       <ul class="chips">
-        <li class="chip" data-en="Football">Fútbol</li>
+        <li class="chip chip--photo" tabindex="0">
+          <img class="chip__photo" src="assets/interes-futsal.jpg" alt="" style="--pos: 56% 14%" />
+          <span data-en="Futsal">Futsal</span>
+          <span class="chip__preview" aria-hidden="true">
+            <img src="assets/interes-futsal.jpg" alt="" loading="lazy" />
+          </span>
+        </li>
         <li class="chip" data-en="Formula 1">Fórmula 1</li>
-        <li class="chip" data-en="Music">Música</li>
+        <li class="chip chip--photo chip--photo-end" tabindex="0">
+          <img class="chip__photo" src="assets/interes-musica.jpg" alt="" style="--pos: 45% 42%" />
+          <span data-en="Music">Música</span>
+          <span class="chip__preview" aria-hidden="true">
+            <img src="assets/interes-musica.jpg" alt="" loading="lazy" />
+          </span>
+        </li>
       </ul>
     </section>
 
@@ -223,7 +284,7 @@
         <article class="project-card">
           <div class="project-card__media">
             <!-- Captura del proyecto (ver assets/LEEME.txt) -->
-            <img src="assets/proyecto-pitwall.png"
+            <img src="assets/proyecto-pitwall.jpg"
                  alt="Captura de PIT WALL, app de estadísticas de F1"
                  onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
           </div>
@@ -233,7 +294,7 @@
               <span class="project-card__status" data-en="Demo available">Demo disponible</span>
             </div>
             <h3 class="project-card__title" data-en="PIT WALL — F1 Stats">PIT WALL — Estadísticas de F1</h3>
-            <p class="project-card__desc" data-en="Personal F1 statistics app (1980–2026 seasons): driver and constructor standings, race calendar and results, a cross-season comparator and an admin panel to enter each Grand Prix's results.">
+            <p class="project-card__desc" data-en="Personal F1 statistics app (1950–2026 seasons): driver and constructor standings, race calendar and results, a cross-season comparator and an admin panel to enter each Grand Prix's results.">
               App personal de estadísticas de Fórmula 1 (temporadas 1950–2026): posiciones de pilotos
               y constructores, calendario y resultados por carrera, comparador entre temporadas y un
               panel de administración para cargar los resultados de cada Gran Premio.
@@ -255,10 +316,82 @@
           </div>
         </article>
 
-        <!-- PROYECTO 2 — Pokédex (TP) -->
+        <!-- PROYECTO 2 — PitProde (prode de F1) -->
         <article class="project-card">
           <div class="project-card__media">
-            <img src="assets/proyecto-pokedex.png"
+            <img src="assets/proyecto-pitprode.png"
+                 alt="Captura de PitProde, prode de Fórmula 1"
+                 onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta-row">
+              <span class="project-card__eyebrow" data-en="Full Stack">Full Stack</span>
+              <span class="project-card__status" data-en="Demo available">Demo disponible</span>
+            </div>
+            <h3 class="project-card__title" data-en="PitProde — F1 prediction game">PitProde — Prode de Fórmula 1</h3>
+            <p class="project-card__desc" data-en="F1 prediction game among friends: an organizer enters players, the Grand Prix calendar, each player's prediction (P1, P2, P3 and pole) and the actual results, and the app computes points and the standings. Backend built from scratch in Node without frameworks, in controller/service/repository layers, with its own REST API and PostgreSQL. Fully documented: spec with 30 business rules, architecture plan, decision log and user manual. Built for the Generación T program.">
+              Prode de Fórmula 1 entre amigos: un organizador carga los jugadores, el calendario de
+              Grandes Premios, el pronóstico de cada uno (P1, P2, P3 y pole) y los resultados reales,
+              y la app calcula los puntos y arma la tabla. Backend propio en Node sin frameworks, en
+              capas controller/service/repository, con API REST y PostgreSQL. Documentado de punta a
+              punta: especificación con 30 reglas de negocio, plan de arquitectura, registro de
+              decisiones y manual de uso. Lo hice en la formación Generación T.
+            </p>
+            <ul class="chips chips--sm">
+              <li class="chip">JavaScript</li>
+              <li class="chip">Node.js</li>
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">SQLite</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-card__date">2026</span>
+              <div class="project-card__links">
+                <a href="https://pitprode.netlify.app" class="btn btn--demo btn--sm" target="_blank" rel="noopener" data-en="Demo">Demo</a>
+                <a href="https://github.com/joakinkong/PitProde" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="Repository">Repositorio</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 3 — 35 Racing (juego multijugador en red, grupal) -->
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="assets/proyecto-35racing.png"
+                 alt="Captura de 35 Racing, juego de carreras multijugador"
+                 onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta-row">
+              <span class="project-card__eyebrow" data-en="Game">Videojuego</span>
+              <span class="project-card__status" data-en="Team project">Proyecto grupal</span>
+            </div>
+            <h3 class="project-card__title">35 Racing</h3>
+            <p class="project-card__desc" data-en="Top-down 2D F1-style racing game with LAN multiplayer: up to 8 players race from their own computers against an authoritative server synced over TCP and UDP, written directly on Java sockets. Supports up to 22 cars with bots in three difficulty levels, optional qualifying, tournaments with points and the 24 circuits of the 2026 season. Final project for the Network Programming course, built by a team of five.">
+              Juego de carreras 2D estilo F1 con vista cenital y multijugador en red local: hasta 8
+              jugadores corren desde sus propias computadoras contra un servidor autoritativo
+              sincronizado por TCP y UDP, programado directamente sobre sockets de Java. Hasta 22 autos
+              con bots en tres niveles, clasificación opcional, torneos con puntos y los 24 circuitos
+              de la temporada 2026. Proyecto final de Programación sobre Redes, en un equipo de cinco.
+            </p>
+            <ul class="chips chips--sm">
+              <li class="chip">Java</li>
+              <li class="chip">LibGDX</li>
+              <li class="chip">Gradle</li>
+              <li class="chip">TCP / UDP</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-card__date">2026</span>
+              <div class="project-card__links">
+                <a href="https://github.com/joakinkong/35-Racing" class="btn btn--ghost btn--sm" target="_blank" rel="noopener" data-en="Repository">Repositorio</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 4 — Pokédex (TP) -->
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="assets/proyecto-pokedex.jpg"
                  alt="Captura de la Pokédex web"
                  onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
           </div>
@@ -289,10 +422,10 @@
           </div>
         </article>
 
-        <!-- PROYECTO 3 — Sistema de Asistencia (privado) -->
+        <!-- PROYECTO 5 — Sistema de Asistencia (privado) -->
         <article class="project-card">
           <div class="project-card__media">
-            <img src="assets/proyecto-asistencia.png"
+            <img src="assets/proyecto-asistencia.jpg"
                  alt="Captura del sistema de asistencia de la E.T. N°35"
                  onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
           </div>
@@ -326,10 +459,10 @@
           </div>
         </article>
 
-        <!-- PROYECTO 4 — Veredas Seguras (tótems de seguridad) -->
+        <!-- PROYECTO 6 — Veredas Seguras (tótems de seguridad) -->
         <article class="project-card">
           <div class="project-card__media">
-            <img src="assets/proyecto-veredas.png"
+            <img src="assets/proyecto-veredas.jpg"
                  alt="Captura del panel de control de Veredas Seguras"
                  onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
           </div>
@@ -339,10 +472,10 @@
               <span class="project-card__status" data-en="Demo available">Demo disponible</span>
             </div>
             <h3 class="project-card__title" data-en="Veredas Seguras — Safety totems">Veredas Seguras — Tótems de seguridad</h3>
-            <p class="project-card__desc" data-en="Control panel to manage street-side safety totems (emergency call devices) in Comuna 10, Buenos Aires. A school project for E.T. N°35 featuring an operator dashboard (live map, panic alerts, network stats) and a public totem screen with a full-screen emergency button. Runs entirely in the browser, no backend. The demo requires the password: veredas2026.">
+            <p class="project-card__desc" data-en="Control panel to manage street-side safety totems (emergency call devices) in Comuna 10, Buenos Aires. A school project for E.T. N°35 that came out of the AeroHack Joven workshop (Fundación Ciencia Joven), featuring an operator dashboard (live map, panic alerts, network stats) and a public totem screen with a full-screen emergency button. Runs entirely in the browser, no backend. The demo requires the password: veredas2026.">
               Panel de control para gestionar tótems de seguridad (dispositivos de auxilio en la vía
-              pública) en la Comuna 10 de CABA. Proyecto escolar de la E.T. N°35 con un dashboard
-              operativo (mapa en tiempo real, alertas de pánico, estadísticas de red) y una pantalla
+              pública) en la Comuna 10 de CABA. Proyecto escolar de la E.T. N°35 surgido del taller
+              AeroHack Joven (Fundación Ciencia Joven), con un dashboard operativo (mapa en tiempo real, alertas de pánico, estadísticas de red) y una pantalla
               pública de tótem con botón de emergencia a pantalla completa. Corre 100% en el navegador,
               sin backend. La demo pide la contraseña: veredas2026.
             </p>
@@ -362,10 +495,10 @@
           </div>
         </article>
 
-        <!-- PROYECTO 5 — App Armario (armario digital) -->
+        <!-- PROYECTO 7 — App Armario (armario digital) -->
         <article class="project-card">
           <div class="project-card__media">
-            <img src="assets/proyecto-armario.png"
+            <img src="assets/proyecto-armario.jpg"
                  alt="Captura de App Armario"
                  onerror="this.classList.add('project-card__img--placeholder'); this.removeAttribute('src');" />
           </div>
