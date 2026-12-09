@@ -13,7 +13,7 @@ Está hecho como **sitio estático** con HTML, CSS y JavaScript plano, sin frame
 - **Habilidades**: lenguajes, tecnologías y herramientas que uso, con sus logos.
 - **Trayectoria**: educación, cursos y competencias (con links a cada certificado) e intereses.
 - **Proyectos**: una selección de proyectos con descripción, tecnologías usadas y links a repositorio y demo.
-- **Contacto**: email, teléfono y GitHub.
+- **Contacto**: email, teléfono, GitHub y LinkedIn.
 
 La navbar tiene scroll-spy (resalta la sección que estás viendo), y hay botones para cambiar entre modo claro/oscuro y entre español/inglés, ambos con la preferencia guardada en `localStorage`.
 
@@ -44,4 +44,4 @@ git clone https://github.com/joakinkong/CV-online.git
 
 ## Contacto
 
-¿Tenés feedback sobre el sitio o querés hablar de alguno de los proyectos? Escribime a **joakinbarreira@gmail.com** o encontrame en [GitHub](https://github.com/joakinkong).
+¿Tenés feedback sobre el sitio o querés hablar de alguno de los proyectos? Escribime a **joakinbarreira@gmail.com** o encontrame en [GitHub](https://github.com/joakinkong) y [LinkedIn](https://www.linkedin.com/in/joaqu%C3%ADn-barreira-161474455/).
